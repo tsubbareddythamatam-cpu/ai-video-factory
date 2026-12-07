@@ -57,8 +57,8 @@ public class Main {
                     case "--resume" -> resume = Path.of(requireValue(args, ++i, "--resume"));
                     case "--demo" -> demo = true;
                     case "--help" -> {
-                        System.out.println("Usage: java -jar YoutubeAgents.jar --topic <topic> [--demo] [--checkpoint <file>]");
-                        System.out.println("       java -jar YoutubeAgents.jar --resume <file> [--demo]");
+                        System.out.println("Usage: java -jar youtube.jar --topic <topic> [--demo] [--checkpoint <file>]");
+                        System.out.println("       java -jar youtube.jar --resume <file> [--demo]");
                         System.out.println("Publishing is not implemented. Providers are loaded using ServiceLoader.");
                         System.exit(0);
                     }

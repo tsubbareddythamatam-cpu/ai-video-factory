@@ -2,12 +2,12 @@
 
 ## Purpose and scope
 
-AI Video Factory is a modular platform for researching, producing, checking,
+YouTube is a modular platform for researching, producing, checking,
 approving, and publishing short-form video. Human approval is a hard boundary:
 the publishing adapters accept only projects with an `APPROVED` approval
 record, a passing validation result, and no high-risk copyright check.
 
-The diagrams describe the target architecture for `ai-video-factory`, using
+The diagrams describe the target architecture for `youtube`, using
 Java 21, Spring Boot 3.5, Spring AI 1.0, PostgreSQL, Kafka, Redis, MinIO, and
 the Next.js/TypeScript frontend. The existing repository is an early
 single-module foundation; these diagrams are the intended modular-monolith
@@ -23,7 +23,7 @@ flowchart LR
     ai[AI model providers]
     search[Search and trend sources]
 
-    subgraph system["AI Video Factory"]
+    subgraph system["YouTube"]
         web[Web dashboard]
         api[Platform API and workflow engine]
         creator -->|reviews, starts, configures| web

@@ -1,8 +1,8 @@
-# AI Video Factory
+# YouTube
 
 Foundation for the content-factory platform: Java 21, Spring Boot 3.5, a Maven modular monolith, PostgreSQL/Flyway, Kafka, Redis, and local Prometheus/Grafana infrastructure. Maven modules are `common`, `auth`, `workflow`, `agent`, `provider`, `upload`, `analytics`, `dashboard`, and the `app` composition root. The legacy checkpoint workflow and approval API are retained as an early implementation.
 
-The platform is under active development. Provider API integrations, the complete agent/workflow runtime, asset APIs, dashboard, and publishing services are not production implementations yet. Publishing is disabled.
+The YouTube content platform is under active development. Provider API integrations, the complete agent/workflow runtime, asset APIs, dashboard, and publishing services are not production implementations yet. Publishing is disabled.
 
 ## Build and run
 
